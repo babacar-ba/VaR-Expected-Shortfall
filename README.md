@@ -16,13 +16,13 @@ Exemple : une VaR à 95 % sur un jour signifie qu'il y a 5 % de chances que la p
 
 **Définition.** Soit $L$ la perte du portefeuille sur l'horizon considéré. La VaR au niveau de confiance $\alpha$ est le quantile $\alpha$ de la distribution de $L$ :
 
-$$\mathrm{VaR}_\alpha(L) = \inf\{\, l \in \mathbb{R} \mid P(L \le l) \ge \alpha \,\}$$
+$$\mathrm{VaR}_\alpha(L) = \inf \lbrace\, l \in \mathbb{R} \mid P(L \le l) \ge \alpha \,\rbrace$$
 
 **Cas paramétrique (loi normale, moyenne nulle).**
 
 $$\mathrm{VaR}_\alpha = z_\alpha \times \sigma \times P$$
 
-avec $P$ la valeur du portefeuille, $\sigma$ la volatilité sur la période et $z_\alpha = \Phi^{-1}(\alpha)$ : $z_{95\%} \approx 1{,}65$ et $z_{99\%} \approx 2{,}33$.
+avec $P$ la valeur du portefeuille, $\sigma$ la volatilité sur la période et $z_\alpha = \Phi^{-1}(\alpha)$, soit **1,65 à 95 %** et **2,33 à 99 %**.
 
 **Cas de plusieurs facteurs de risque corrélés (forme matricielle).**
 
@@ -56,7 +56,7 @@ L'ES est donc la moyenne des VaR de tous les niveaux supérieurs à $\alpha$.
 
 $$\mathrm{ES}_\alpha = \beta_\alpha \times \sigma \times P \quad \text{avec} \quad \beta_\alpha = \frac{\varphi(z_\alpha)}{1-\alpha}$$
 
-soit $\beta_{95\%} \approx 2{,}06$ et $\beta_{99\%} \approx 2{,}67$. L'ES est donc toujours supérieur à la VaR au même niveau de confiance.
+soit **2,06 à 95 %** et **2,67 à 99 %**. L'ES est donc toujours supérieur à la VaR au même niveau de confiance.
 
 **Une mesure de risque cohérente** (Artzner et al., 1999). Une mesure de risque $\rho$ est cohérente si elle vérifie :
 
